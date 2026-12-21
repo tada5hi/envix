@@ -427,7 +427,8 @@ Methods are bound, so they can be destructured. `new Envix()` without options re
 | `orFail` | `orFail(value, key?)` | Return `value` without `undefined`, or throw `NotSetError` |
 | `oneOf` | `oneOf(values)` | First entry that is not `undefined` |
 | `Envix` | `new Envix(source?)` | Readers, `has` and `write` over a custom source |
-| `envix` | | The default instance over the runtime environment |
+| `IEnvix` | | The interface `Envix` implements; type parameters and fields with it to accept any implementation |
+| `envix` | | The default instance over the runtime environment, typed as `IEnvix` |
 | `toInt`, `toFloat`, `toNumber` | `toX(value, { strict? })` | The number parsers behind the readers |
 | `toArray`, `toBoolArray`, `toNumberArray` | `toX(value, { separator?, min?, max?, map?, strict? })` | The list parsers; `map` applies to `toArray` and `toNumberArray`, `strict` to `toNumberArray` |
 | `toBool` | `toBool(value)` | The boolean parser |
