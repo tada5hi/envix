@@ -3,6 +3,7 @@ import type {
     DefaultReadOptions,
     EnvixKey,
     EnvixOptions,
+    IEnvix,
     OptionalReadOptions,
     ReadOptions,
     RequiredReadOptions,
@@ -25,7 +26,7 @@ import type {
     NumberParseOptions,
 } from './utils';
 
-export class Envix {
+export class Envix implements IEnvix {
     protected source: EnvixOptions;
 
     /**
