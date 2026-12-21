@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/tada5hi/envix/compare/v2.0.1...v2.1.0) (2026-12-21)
+
+
+### Features
+
+* add IEnvix interface and type the default instance with it ([133a6fd](https://github.com/tada5hi/envix/commit/133a6fd6838632e4dfadc8df471c17fd5de1312c))
+
 ## [2.0.1](https://github.com/tada5hi/envix/compare/v2.0.0...v2.0.1) (2026-11-20)
 
 
